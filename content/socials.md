@@ -9,8 +9,8 @@ Do not enter passwords, API keys, or private contact details here: this reposito
 | --- | --- | --- |
 | GitHub | @sebidc | https://github.com/sebidc |
 | Email | PLACEHOLDER | PLACEHOLDER |
-| Instagram | PLACEHOLDER | PLACEHOLDER |
-| Facebook | PLACEHOLDER | PLACEHOLDER |
+| Instagram | @dcsebastian_ | https://www.instagram.com/dcsebastian_/ |
+| Facebook | Sebastian Dela Cruz (Sebi) | https://www.facebook.com/dcsebastiann |
 | Messenger | PLACEHOLDER | PLACEHOLDER |
 | Threads | PLACEHOLDER | PLACEHOLDER |
 | TikTok | PLACEHOLDER | PLACEHOLDER |
@@ -18,7 +18,7 @@ Do not enter passwords, API keys, or private contact details here: this reposito
 | X / Twitter | PLACEHOLDER | PLACEHOLDER |
 | Bluesky | PLACEHOLDER | PLACEHOLDER |
 | Mastodon | PLACEHOLDER | PLACEHOLDER |
-| LinkedIn | PLACEHOLDER | PLACEHOLDER |
+| LinkedIn | Sebastian Guile Dela Cruz | https://www.linkedin.com/in/sebi-dc/ |
 | Fiverr | PLACEHOLDER | PLACEHOLDER |
 | Upwork | PLACEHOLDER | PLACEHOLDER |
 | Behance | PLACEHOLDER | PLACEHOLDER |
@@ -48,7 +48,7 @@ Do not enter passwords, API keys, or private contact details here: this reposito
 | Patreon | PLACEHOLDER | PLACEHOLDER |
 | Carrd | PLACEHOLDER | PLACEHOLDER |
 | Linktree | PLACEHOLDER | PLACEHOLDER |
-| Personal website | PLACEHOLDER | PLACEHOLDER |
+| Personal website | Sebi dela Cruz — Framer portfolio | https://sebidc.framer.wiki/ |
 | Flickr | PLACEHOLDER | PLACEHOLDER |
 | 500px | PLACEHOLDER | PLACEHOLDER |
 | VSCO | PLACEHOLDER | PLACEHOLDER |
