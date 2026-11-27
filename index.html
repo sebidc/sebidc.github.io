@@ -126,6 +126,14 @@ p{max-width:70ch}
 .works{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
 .work{padding:18px 2ch 14px}
 .work pre{font-size:12px;line-height:1.15;height:9.5em;display:grid;place-items:center;color:var(--fg)}
+.works.projects{margin-top:10px}
+.proj{display:flex;flex-direction:column;text-decoration:none;transition:background .15s,color .15s}
+.proj .desc{color:var(--dim);font-size:12.5px;margin-top:10px;flex:1}
+.proj .go{border-bottom:1px dotted var(--fg)}
+.proj:hover{background:var(--fg);color:var(--bg);text-shadow:none}
+.proj:hover .desc,.proj:hover .dim{color:#444}
+.proj:hover .ttl,.proj:hover .ttr{background:var(--fg);color:var(--bg)}
+.proj:hover pre{color:var(--bg)}
 .work .row{display:flex;justify-content:space-between;margin-top:12px}
 
 .tags{display:flex;flex-wrap:wrap;gap:6px 1.2ch;margin-top:4px}
@@ -307,7 +315,41 @@ textarea:focus{border-color:var(--fg)}
             <!-- WORKS -->
             <section class="tab" data-tab="works" hidden>
               <h2 class="big">works</h2>
-              <p class="prompt">ls ~/works</p>
+              <p class="prompt">ls ~/projects</p>
+              <h3>live projects</h3>
+              <div class="works projects">
+                <a class="panel work proj" href="https://sebidc.github.io/sebi.emojis/" target="_blank" rel="noopener">
+                  <span class="ttl">sebi.emojis/</span><span class="ttr">01</span>
+<pre>  .-""""-.     .-""""-.
+ /  ^  ^  \   /  -  o  \
+|    \/    | |    __    |
+ \  '--'  /   \  '--'  /
+  '-.__.-'     '-.__.-'</pre>
+                  <p class="desc">A little Sebi for every mood. Transparent stickers, a searchable gallery and full PNG downloads.</p>
+                  <div class="row"><span class="go">open ↗</span><span class="dim">sticker collection</span></div>
+                </a>
+                <a class="panel work proj" href="https://sebidc.github.io/sebi.tools/" target="_blank" rel="noopener">
+                  <span class="ttl">sebi.tools/</span><span class="ttr">02</span>
+<pre>┌──────────────────────┐
+│ [qr]  [img]  [pdf]   │
+│ [mp4] [mp3]  [zip]   │
+│ > runs on-device_    │
+└──────────────────────┘</pre>
+                  <p class="desc">QR codes, image editing, PDFs and media tools that run right on your device.</p>
+                  <div class="row"><span class="go">open ↗</span><span class="dim">browser tools</span></div>
+                </a>
+                <a class="panel work proj" href="https://sebidc.github.io/sebi.cobalt/" target="_blank" rel="noopener">
+                  <span class="ttl">sebi.cobalt/</span><span class="ttr">03</span>
+<pre>      │  paste link
+      │
+    \ │ /
+     \│/
+  ════╧════  saved.</pre>
+                  <p class="desc">A simple place to save public videos, audio and photos.</p>
+                  <div class="row"><span class="go">open ↗</span><span class="dim">media downloader</span></div>
+                </a>
+              </div>
+              <h3>in the oven</h3>
               <div class="works">
                 <div class="panel work"><span class="ttl">video_edits/</span><pre data-spin="0"></pre><div class="row"><span>coming soon</span><span class="dim">capcut</span></div></div>
                 <div class="panel work"><span class="ttl">cgi/</span><pre data-spin="1"></pre><div class="row"><span>coming soon</span><span class="dim">blender · c4d</span></div></div>
@@ -616,8 +658,8 @@ function go(tab, quiet){
   return true;
 }
 $('#menu').addEventListener('click', e => { const b = e.target.closest('button'); if (b) go(b.dataset.tab); });
-$$('#menu button, .btn, td a').forEach(el => el.addEventListener('pointerenter', () => SFX.hover()));
-$$('.btn, td a').forEach(el => el.addEventListener('click', () => SFX.enter()));
+$$('#menu button, .btn, td a, .proj').forEach(el => el.addEventListener('pointerenter', () => SFX.hover()));
+$$('.btn, td a, .proj').forEach(el => el.addEventListener('click', () => SFX.enter()));
 addEventListener('resize', () => { if (cur === 'home') sizeField(); });
 
 /* a quick negative blip, used on tab switch */
@@ -631,9 +673,10 @@ const out = $('#out'), cin = $('#cmdIn');
 function say(t){ out.innerHTML = ''; out.textContent = t; }
 const LINKS = {instagram:'https://www.instagram.com/dcsebastian_/', facebook:'https://www.facebook.com/dcsebastiann', tiktok:'https://www.tiktok.com/@dc_sebastiang',
   threads:'https://www.threads.net/@dc.sebastiang', x:'https://x.com/dc__sebastiang', youtube:'https://www.youtube.com/@dc__sebastiang', fiverr:'https://www.fiverr.com/sebi__dc',
-  linkedin:'https://www.linkedin.com/in/sebi-dc/', github:'https://github.com/sebidc', gitlab:'https://gitlab.com/sebidc'};
+  linkedin:'https://www.linkedin.com/in/sebi-dc/', github:'https://github.com/sebidc', gitlab:'https://gitlab.com/sebidc',
+  emojis:'https://sebidc.github.io/sebi.emojis/', tools:'https://sebidc.github.io/sebi.tools/', cobalt:'https://sebidc.github.io/sebi.cobalt/'};
 const CMDS = {
-  help: () => say('commands: home about journey works stack socials contact · open <site> · whoami · date · mute/unmute · clear · reboot\nkeys: 0–6 switch · ↑↓ move · / focus prompt'),
+  help: () => say('commands: home about journey works stack socials contact · open <site|emojis|tools|cobalt> · whoami · date · mute/unmute · clear · reboot\nkeys: 0–6 switch · ↑↓ move · / focus prompt'),
   whoami: () => say('sebi — multimedia editor, 10 yrs. video · CGI · code.'),
   date: () => say(new Date().toString()),
   clear: () => say(''),
